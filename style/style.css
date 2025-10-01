@@ -1,0 +1,51 @@
+
+        /* Paleta de Colores simplificada */
+        :root {
+            --rojo-fuego: #D90429;
+            --amarillo-aji: #FFC300;
+            --verde-andino: #2A9D8F;
+            --gris-texto: #333333;
+            --blanco: #FFFFFF;
+        }
+
+        /* Estilos Generales */
+        body { font-family: sans-serif; margin: 0; padding: 0; color: var(--gris-texto); background-color: #f4f4f4; line-height: 1.5; }
+        h1, h2, h3 { text-align: center; color: var(--rojo-fuego); }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        .section { padding: 40px 20px; text-align: center; }
+
+        /* Header y Logo */
+        .header { background-color: var(--verde-andino); color: var(--blanco); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-placeholder { width: 120px; height: 30px; background-color: var(--blanco); color: var(--gris-texto); line-height: 30px; font-weight: bold; }
+        .nav a { color: var(--blanco); text-decoration: none; margin-left: 15px; font-size: 0.9rem; }
+
+        /* Botón CTA (IX) */
+        .cta-button { background-color: var(--rojo-fuego); color: var(--blanco); padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 20px; transition: background-color 0.3s; }
+        .cta-button:hover { background-color: #A8001F; }
+
+        /* Hero */
+        .hero { background: #333 url('https://via.placeholder.com/1000x400/D90429/FFFFFF?text=Pique+Macho+La+Paz') no-repeat center center/cover; color: var(--blanco); padding: 80px 20px; }
+        .hero h1 { color: var(--amarillo-aji); font-size: 2.5rem; margin-bottom: 5px; }
+        .hero p { font-size: 1.2rem; margin-top: 5px; }
+
+        /* Restaurantes */
+        .restaurants-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background-color: var(--blanco); padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: left; }
+        .promo { background-color: var(--amarillo-aji); padding: 5px 10px; border-radius: 3px; font-weight: bold; display: inline-block; margin-bottom: 10px; font-size: 0.9rem; }
+        .card h3 { color: var(--verde-andino); text-align: left; margin-top: 0; }
+        .location { font-size: 0.9rem; color: #666; }
+
+        /* Macho Especial */
+        .special-macho { background-color: var(--verde-andino); color: var(--blanco); padding: 40px 20px; }
+        .special-macho h2 { color: var(--amarillo-aji); }
+        .special-image-placeholder { width: 100%; max-width: 400px; height: 200px; background: #FFF url('../imagen/piq.jpg') no-repeat center center/cover; margin: 20px auto; border-radius: 5px; }
+
+        /* Testimonios */
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .testimonial { background-color: var(--blanco); padding: 15px; border-left: 4px solid var(--rojo-fuego); font-style: italic; }
+        .testimonial strong { display: block; margin-top: 5px; font-style: normal; color: var(--rojo-fuego); }
+        .gallery-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+        .gallery-photos div { height: 100px; background: #CCC url('https://via.placeholder.com/100x100?text=Foto') no-repeat center center/cover; border-radius: 3px; }
+
+        /* Footer */
+        .footer { background-color: var(--gris-texto); color: #ccc; padding: 20px; font-size: 0.8rem; }
